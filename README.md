@@ -5,7 +5,6 @@ I'm building strong foundations in Data Structures & Algorithms with C++, and sl
 ## 🔭 What I'm Working On
 - Strengthening my DSA fundamentals
 - Solving problems on LeetCode and Codeforces to sharpen my problem-solving patterns
-- Exploring creative coding ideas, like a laptop-based instrument 👀
 
 ## 🌱 Currently Learning
 - C++ (STL and problem solving)
